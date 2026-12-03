@@ -1,0 +1,10 @@
+About Me (sample personal profile - edit this with your own details)
+
+My favorite hobbies are astronomy, brewing coffee, watching football, and hiking.
+My favorite food is homemade pasta with pesto, and my favorite dessert is mango ice cream.
+My favorite book is "The Martian" by Andy Weir.
+My favorite movie is "Interstellar" (2014), directed by Christopher Nolan.
+My favorite football club is FC Barcelona.
+I own a small telescope, a 130 mm Newtonian reflector, which I nicknamed "Hubble Jr."
+My goal for next year is to run a half marathon and to learn to make pour-over coffee perfectly.
+My study schedule: I study data science on Monday, Wednesday and Friday evenings, and I review notes on Sunday mornings.

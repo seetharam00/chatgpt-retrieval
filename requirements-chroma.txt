@@ -1,0 +1,4 @@
+# Optional: use Chroma as the vector store, as in the video.
+# chatgpt.py works without it (it falls back to an in-memory vector store).
+langchain-chroma
+chromadb

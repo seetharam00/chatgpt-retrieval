@@ -1,0 +1,25 @@
+My Coffee Brewing Guide
+
+General rules
+- A good starting ratio is 1:16 - one gram of coffee for every 16 grams of water.
+- Use water just off the boil, about 90-96 °C (195-205 °F).
+- Grind the beans right before brewing; ground coffee goes stale within minutes to hours.
+- Weigh coffee and water with a kitchen scale for consistent results.
+
+Pour-over (V60)
+- Grind: medium-fine, like table salt.
+- Recipe: 15 g coffee, 250 g water.
+- Bloom with 30-40 g of water for 30-45 seconds, then pour slowly in circles.
+- Total brew time should be about 2:30 to 3:30 minutes. If it is sour, grind finer; if bitter, grind coarser.
+
+French press
+- Grind: coarse, like sea salt.
+- Recipe: 30 g coffee, 500 g water. Steep for 4 minutes, then press slowly.
+
+Espresso
+- Grind: fine. Typical shot: 18 g coffee in, about 36 g espresso out (1:2 ratio), in 25-30 seconds.
+
+Cold brew
+- Grind: extra coarse. Ratio about 1:8. Steep in the fridge for 12-18 hours, then filter and dilute to taste.
+
+Fun fact: Coffee beans are actually the seeds of a cherry-like fruit. The two main species are Arabica and Robusta; Robusta has roughly twice the caffeine.
